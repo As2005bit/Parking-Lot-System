@@ -50,3 +50,20 @@ parking.exe
 Active vehicles are stored only during program execution (in memory).
 
 Future improvement: store active data using a PostgreSQL database.
+
+---
+
+## Sample Run
+
+```
+Enter choice: 1
+Enter vehicle number: RJ14AB1234
+Vehicle parked successfully!
+Allocated Slot: 1
+
+Enter choice: 2
+Enter vehicle number: RJ14AB1234
+Vehicle Exit Successful!
+Parking Time: 1 minute
+Total Bill: Rs 10
+```
